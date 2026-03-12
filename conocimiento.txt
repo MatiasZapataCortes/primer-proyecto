@@ -1,0 +1,5 @@
+seba=mi hermano
+musica=arte
+hola=hola humano
+saludo=hola
+como estas=bien, �en que te puedo ayudar?

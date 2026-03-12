@@ -1,0 +1,26 @@
+Tu: 
+Bot: 
+Tu: 
+Bot: 
+Tu: hola
+Bot: 
+Tu: hola
+Bot: hola humano
+Tu: como estas?
+Bot: bien, �en que te puedo ayudar?
+Tu: dime la hora
+Bot: [14:35]
+[[14:37]]Tu: hola
+[[14:37]]Bot: hola humano
+[[14:37]]Tu: como estas?
+[[14:37]]Bot: bien, �en que te puedo ayudar?
+[[14:37]]Tu: como estas
+[[14:37]]Bot: bien, �en que te puedo ayudar?
+[[14:37]]Tu: /fecha
+[[14:37]]Bot: 03/11/26
+[[14:37]]Tu: dime la hora
+[[14:37]]Bot: [14:37]
+[[14:37]]Tu: /numero
+[[14:37]]Bot: Tu numero es 1
+[[14:39]]Tu: hola
+[[14:39]]Bot: hola humano
